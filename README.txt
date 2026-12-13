@@ -1,0 +1,1 @@
+Alle Dateien gemeinsam in dasselbe Verzeichnis eines statischen HTTPS-Hosts hochladen. index.html öffnen; in Chrome Android über Menü > App installieren. Offline ist die Oberfläche verfügbar; Habitica-Synchronisation und Wertungen benötigen Internet. Keine Offline-Warteschlange. Lokales Öffnen per file:// ermöglicht keine Service-Worker-Installation.
