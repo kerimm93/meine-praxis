@@ -1,1 +1,5 @@
 Alle Dateien gemeinsam in dasselbe Verzeichnis eines statischen HTTPS-Hosts hochladen. index.html öffnen; in Chrome Android über Menü > App installieren. Offline ist die Oberfläche verfügbar; Habitica-Synchronisation und Wertungen benötigen Internet. Keine Offline-Warteschlange. Lokales Öffnen per file:// ermöglicht keine Service-Worker-Installation.
+
+Version 0.4: Habit Review – Prompt kopieren, JSON-Handoff einfügen, Vorschau bestätigen. Review-Zeiträume sind zusätzliche Konfiguration, keine Habitica-Wertungen. Nach Änderungen des Aufgabenbestands zuerst synchronisieren und den Prompt erneut kopieren. Altimporte ohne belegte Reset-Frequenz können bei Frequenzwechsel weiterhin als unsicher markiert werden; neu importierte Tageszähler behalten ihre Herkunft. Keine Zugangsdaten in Prompt/JSON.
+
+Version 0.4.1: Unveränderte ältere Daily-Zielversionen bleiben importierbar; neue oder geänderte Ziele unterliegen weiterhin der aktuellen typabhängigen Validierung.
