@@ -3,3 +3,9 @@ Alle Dateien gemeinsam in dasselbe Verzeichnis eines statischen HTTPS-Hosts hoch
 Version 0.4: Habit Review – Prompt kopieren, JSON-Handoff einfügen, Vorschau bestätigen. Review-Zeiträume sind zusätzliche Konfiguration, keine Habitica-Wertungen. Nach Änderungen des Aufgabenbestands zuerst synchronisieren und den Prompt erneut kopieren. Altimporte ohne belegte Reset-Frequenz können bei Frequenzwechsel weiterhin als unsicher markiert werden; neu importierte Tageszähler behalten ihre Herkunft. Keine Zugangsdaten in Prompt/JSON.
 
 Version 0.4.1: Unveränderte ältere Daily-Zielversionen bleiben importierbar; neue oder geänderte Ziele unterliegen weiterhin der aktuellen typabhängigen Validierung.
+
+Version 0.4.2: Aktuelle Wochen-/Monatszähler werden für passende Ziele (einzelne Ausführungen, alle Wochentage) direkt verwendet. Kein Addieren lokaler Tageswerte zum API-Zähler; keine erfundene Tagesverteilung. Bei abweichenden Zeiträumen oder eingeschränkten Wochentagen bleiben nur belegte Tageswerte verfügbar.
+
+Version 0.4.3: Optionaler Ansichtsfilter für heute abgeschlossene Dailies, unabhängig von Zielquoten. Wiederholbare Habits bleiben sichtbar. Einstellung bleibt lokal gespeichert; bei unbestätigtem Tagesstand wird nichts aufgrund veralteter Abschlussdaten ausgeblendet. In „Ausgeblendet“ bleibt die bisherige Ansicht unverändert.
+
+Version 0.4.4: Bestätigte Habit-Wertungen aktualisieren Wochen-/Monatszähler aus dem unmittelbar vor der Aktion abgefragten Stand, auch wenn der Nachabgleich fehlschlägt. Ohne gültigen Ausgangszähler wird der alte Periodenzähler verworfen. Keine erneute automatische Wertung.
