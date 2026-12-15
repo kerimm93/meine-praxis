@@ -17,3 +17,5 @@ Version 0.4.6: Explizite individuelle Daily-Abschlüsse werden nicht mehr verwor
 Version 0.4.7: Explizite spätere Daily-Rücknahmen überschreiben frühere Abschlüsse. Ältere individuelle Historieneinträge überschreiben keine neueren expliziten Einträge oder lokalen Snapshots. Cron-Priorität und wertbasierte Rekonstruktion bleiben erhalten.
 
 Version 0.4.8: Neuere lokale Daily-Snapshots (auch completed:false) bleiben vor älteren wertbasierten Abschlüssen geschützt.
+
+Version 0.5.0: Zwei kopierbare Review-Prompts (Start und Abschluss). Optionale, lokal kontobezogene Notion-Zielseite im Review-Dialog; standardmäßig deaktiviert und im Demo-Modus gesperrt. Keine direkte Notion-API-Verbindung. Der Review-Chat darf erst nach ausdrücklicher Freigabe auf der konfigurierten Seite speichern und muss zurücklesen. Eine bereits erhöhte Importrevision bleibt erhalten; unveränderte Revisionen werden wie bisher erhöht.
