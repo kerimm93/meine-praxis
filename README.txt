@@ -9,3 +9,7 @@ Version 0.4.2: Aktuelle Wochen-/Monatszähler werden für passende Ziele (einzel
 Version 0.4.3: Optionaler Ansichtsfilter für heute abgeschlossene Dailies, unabhängig von Zielquoten. Wiederholbare Habits bleiben sichtbar. Einstellung bleibt lokal gespeichert; bei unbestätigtem Tagesstand wird nichts aufgrund veralteter Abschlussdaten ausgeblendet. In „Ausgeblendet“ bleibt die bisherige Ansicht unverändert.
 
 Version 0.4.4: Bestätigte Habit-Wertungen aktualisieren Wochen-/Monatszähler aus dem unmittelbar vor der Aktion abgefragten Stand, auch wenn der Nachabgleich fehlschlägt. Ohne gültigen Ausgangszähler wird der alte Periodenzähler verworfen. Keine erneute automatische Wertung.
+
+Version 0.4.5: Historische Daily-Wertanstiege werden bei zeitnaher Vergleichsbasis als wahrscheinliche Abschlüsse angezeigt (≈✓), nicht als endgültig bestätigte Streaks. Explizite Cron-Abschlüsse haben Vorrang. Keine Rekonstruktion von Habit-Wiederholungen aus Wertanstiegen.
+
+Version 0.4.6: Explizite individuelle Daily-Abschlüsse werden nicht mehr verworfen. Positive rekonstruierte Daily-Abschlüsse zählen für Anzeige und Zielerfüllung wie reguläre Abschlüsse; Herkunft bleibt intern erhalten. Echte Datenlücken bleiben unbekannt. Review-Prompt nutzt diese Arbeitsregel.
